@@ -8,3 +8,6 @@ data/*
 data/processed/*
 !data/processed/*_global_paper.csv
 !data/processed/*_global_ts.csv
+!data/hultgren/
+data/hultgren/*
+!data/hultgren/hultgren_world.csv

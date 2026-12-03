@@ -1,2 +1,2 @@
-ISIMIP3b: 722 files, 12,498,970,154 bytes (12.50 GB)
+ISIMIP3b: 952 files, 15,482,702,197 bytes (15.48 GB)
 ISIMIP3a obsclim: 50 files, 853,000,753 bytes (0.85 GB)

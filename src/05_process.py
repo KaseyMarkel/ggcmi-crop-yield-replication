@@ -6,7 +6,9 @@ Only systems with area in a cell are needed there. If a crop model did not simul
 (CYGMA1p74 has no winter wheat) its other type's yield is used on that area, and this is logged.
 
 Periods (harvest year = reference year in time units + time value):
-    base 1983-2013 (historical); end_ssp126 / end_ssp585 2069-2099;
+    base 1983-2013 (historical); end_ssp126 / end_ssp585 2069-2099; late_ssp126 / late_ssp585 2089-2098
+    (the end-of-century years of Hultgren et al. 2025, for the comparison in src/hultgren/);
+    *_2015co2: the same windows from the SSP5-8.5 runs with CO2 fixed at 2015 levels (late, end, gwl*);
     gwl20 / gwl25 / gwl30: 20-yr windows when each GCM reaches +2 / +2.5 / +3 C above 1850-1900
     (Hauser table), SSP5-8.5 (window may start in the historical run).
 Paper-style aggregation (Jägermeyr et al. 2021 Methods, "Crop yield bias correction"): each run's fractional
@@ -66,7 +68,8 @@ def gwl_window(gcm, level_key, exp="ssp585"):
 pd.DataFrame([dict(gcm=g, level=lk, start=(w := gwl_window(g, lk)) and w[0], end=w and w[1])
               for g in GCM_CMIP for _, lk in GWLS]).to_csv(ROOT / "out" / crop / "gwl_windows.csv", index=False)
 
-PERIODS = ["base", "end_ssp126", "end_ssp585"] + [k for k, _ in GWLS]
+PERIODS = (["base", "end_ssp126", "end_ssp585"] + [k for k, _ in GWLS] + ["late_ssp126", "late_ssp585"]
+           + ["end_2015co2", "late_2015co2"] + [f"{k}_2015co2" for k, _ in GWLS])
 subs = []
 
 
@@ -158,14 +161,15 @@ for i, m in enumerate(models):
         base = {rule: hist[rule]["base"] for rule in hist}
         arr[i, j, 0] = combine(base["zero"])
         series = [("historical", hts)]
-        for s in ("ssp126", "ssp585"):
-            win = {f"end_{s}": (2069, 2099), "_ts": (2015, 2100)}
-            if s == "ssp585":
+        for s in ("ssp126", "ssp585", "ssp585-2015co2"):
+            sfx = "2015co2" if s == "ssp585-2015co2" else s
+            win = {f"end_{sfx}": (2069, 2099), f"late_{sfx}": (2089, 2098), f"_ts_{sfx}": (2015, 2100)}
+            if s.startswith("ssp585"):
                 for k, lk in GWLS:
-                    w = gwl_window(g, lk)
+                    w = gwl_window(g, lk)  # warming windows from the transient-CO2 SSP5-8.5 climate (same climate)
                     if w:
                         assert w[0] >= 2015, "GWL window starts in historical run"
-                        win[k] = w
+                        win[k if s == "ssp585" else f"{k}_2015co2"] = w
             fut, fts, _ = system_means(m, g, s, win, evervalid=ev)
             if fut is None:
                 continue

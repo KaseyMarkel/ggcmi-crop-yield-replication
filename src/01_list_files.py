@@ -2,7 +2,9 @@
 
 usage: 01_list_files.py <crop>
 ISIMIP3b: yield-<code>-{firr,noirr}, historical + ssp126 + ssp585, all crop models x 5 GCMs, default
-sensitivity scenario (transient CO2, 2015soc) -> data/manifest_<crop>.csv
+sensitivity scenario (transient CO2, 2015soc) -> data/manifest_<crop>.csv, plus the SSP5-8.5 runs with CO2 held at
+2015 levels ("2015co2" sensitivity runs, labelled scenario "ssp585-2015co2"), used for the like-for-like comparison
+with Hultgren et al. 2025, whose headline numbers exclude CO2 fertilization
 ISIMIP3a obsclim (GSWP3-W5E5), for FAOSTAT skill scoring -> data/manifest_3a_<crop>.csv
 Total sizes -> out/<crop>/download_size.txt
 """
@@ -42,7 +44,9 @@ for code in cfg["codes"]:
                         irrigation=irr, climate_scenario="obsclim", climate_forcing="gswp3-w5e5")
 
 df = pd.DataFrame(rows)
-df = df[df.sens == "default"]
+fix = (df.sens == "2015co2") & (df.scenario == "ssp585")
+df.loc[fix, "scenario"] = "ssp585-2015co2"
+df = df[(df.sens == "default") | fix]
 df = df.sort_values("version").drop_duplicates(["crop", "model", "gcm", "scenario", "irrigation"], keep="last")
 df.to_csv(DATA / f"manifest_{crop}.csv", index=False)
 d3a = pd.DataFrame(rows3a)

@@ -1,0 +1,5 @@
+crop,scenario,n_runs,with_co2,co2_fixed,co2_effect_pp
+maize,+2.5 °C,55,-12.0,-17.1,5.1
+maize,SSP5-8.5 2089-2098,55,-30.6,-41.0,10.4
+wheat,+2.5 °C,55,9.8,-6.1,15.9
+wheat,SSP5-8.5 2089-2098,55,11.0,-24.0,35.0

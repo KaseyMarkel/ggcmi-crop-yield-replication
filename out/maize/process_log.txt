@@ -60,4 +60,3 @@ done maize simplace-lintul5 ipsl-cm6a-lr
 done maize simplace-lintul5 mpi-esm1-2-hr
 done maize simplace-lintul5 mri-esm2-0
 done maize simplace-lintul5 ukesm1-0-ll
-EXIT 0
