@@ -1,0 +1,16 @@
+gcm,level,start,end
+gfdl-esm4,warming_level_20,2043,2062
+gfdl-esm4,warming_level_25,2055,2074
+gfdl-esm4,warming_level_30,2066,2085
+ipsl-cm6a-lr,warming_level_20,2025,2044
+ipsl-cm6a-lr,warming_level_25,2034,2053
+ipsl-cm6a-lr,warming_level_30,2041,2060
+mpi-esm1-2-hr,warming_level_20,2040,2059
+mpi-esm1-2-hr,warming_level_25,2052,2071
+mpi-esm1-2-hr,warming_level_30,2064,2083
+mri-esm2-0,warming_level_20,2029,2048
+mri-esm2-0,warming_level_25,2042,2061
+mri-esm2-0,warming_level_30,2055,2074
+ukesm1-0-ll,warming_level_20,2022,2041
+ukesm1-0-ll,warming_level_25,2030,2049
+ukesm1-0-ll,warming_level_30,2037,2056

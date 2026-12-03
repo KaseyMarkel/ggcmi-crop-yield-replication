@@ -1,0 +1,7 @@
+variant,"SSP1-2.6, 2069-2099","SSP5-8.5, 2069-2099",+2.0 C (central ~2050),"+2.7 C (central ~2100, current policies)",+3.0 C
+replication (12 crop models x 5 GCMs),-4.7,-27.9,-8.1,-13.0,-15.4
+drop UKESM1-0-LL & IPSL-CM6A-LR,-2.8,-17.1,-7.4,-10.9,-12.6
+FAOSTAT-weighted: interannual r,-3.1,-19.6,-7.4,-11.0,-12.6
+FAOSTAT-weighted: yield level,-4.7,-27.9,-8.1,-15.1,-16.8
++ LPJ-GUESS (13 crop models; post-paper),-3.1,-19.6,-7.4,-11.0,-12.6
+drop ACEA (balanced 11 x 5),-3.6,-27.9,-8.1,-13.0,-15.4

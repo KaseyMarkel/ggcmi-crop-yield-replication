@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+# raw and intermediate data (~20 GB) are downloaded by the scripts
+data/*
+!data/manifest_*.csv
+!data/processed/
+data/processed/*
+!data/processed/*_global_paper.csv
+!data/processed/*_global_ts.csv

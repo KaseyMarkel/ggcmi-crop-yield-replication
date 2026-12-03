@@ -1,0 +1,15 @@
+25/372 ldndc_ipsl-cm6a-lr_w5e5_historical_2015soc_default_yield-mai-noirr_global_annual-gs_1850_2014.nc ok
+50/372 ldndc_ukesm1-0-ll_w5e5_ssp585_2015soc_default_yield-mai-firr_global_annual-gs_2015_2100.nc ok
+75/372 ldndc_mpi-esm1-2-hr_w5e5_ssp126_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+100/372 epic-iiasa_mpi-esm1-2-hr_w5e5_ssp126_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+125/372 dssat-pythia_mpi-esm1-2-hr_w5e5_ssp126_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+150/372 ldndc_ipsl-cm6a-lr_w5e5_ssp126_2015soc_default_yield-mai-firr_global_annual-gs_2015_2100.nc ok
+175/372 cygma1p74_ukesm1-0-ll_w5e5_ssp126_2015soc_default_yield-mai-firr_global_annual-gs_2015_2100.nc ok
+200/372 cygma1p74_mpi-esm1-2-hr_w5e5_historical_2015soc_default_yield-mai-firr_global_annual-gs_1850_2014.nc ok
+225/372 lpjml_ukesm1-0-ll_w5e5_ssp126_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+250/372 crover_ipsl-cm6a-lr_w5e5_ssp585_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+275/372 crover_ipsl-cm6a-lr_w5e5_ssp126_2015soc_default_yield-mai-noirr_global_annual-gs_2015_2100.nc ok
+300/372 pdssat_mri-esm2-0_w5e5_historical_2015soc_default_yield-mai-firr_global_annual-gs_1850_2014.nc ok
+325/372 simplace-lintul5_ukesm1-0-ll_w5e5_historical_2015soc_default_yield-mai-firr_global_annual-gs_1850_2014.nc ok
+350/372 isam_mpi-esm1-2-hr_w5e5_ssp126_2015soc_default_yield-mai-firr_global_annual-gs_2015_2100.nc ok
+done; failures: 0

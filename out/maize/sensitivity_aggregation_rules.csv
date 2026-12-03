@@ -1,0 +1,13 @@
+period,rule,mean,median,q25,q75,max,paper
+end_ssp585,main: missing year in valid cell = 0; baseline >= 0.1 t/ha,-25.4,-27.9,-38.2,-8.3,15.5,-24.1
+end_ssp585,missing = 0; any baseline > 0,285607151993.6,-8.8,-28.0,5.9,16232928211423.3,-24.1
+end_ssp585,missing = 0; baseline >= 0.01 t/ha,-24.0,-19.7,-37.8,-8.1,17.1,-24.1
+end_ssp585,missing = 0; baseline >= 0.5 t/ha,-25.9,-27.9,-38.6,-8.5,14.4,-24.1
+end_ssp585,missing years skipped; baseline >= 0.1 t/ha,-25.4,-27.9,-38.2,-8.3,15.5,-24.1
+end_ssp585,missing years skipped; any baseline > 0,285607151993.2,-8.8,-28.0,5.9,16232928211421.1,-24.1
+end_ssp126,main: missing year in valid cell = 0; baseline >= 0.1 t/ha,-6.9,-4.7,-12.7,0.5,6.8,-6.4
+end_ssp126,missing = 0; any baseline > 0,1498743265084784651534336.0,0.5,-7.1,5.2,85428366109832724869021696.0,-6.4
+end_ssp126,missing = 0; baseline >= 0.01 t/ha,-6.6,-4.5,-12.6,0.5,6.8,-6.4
+end_ssp126,missing = 0; baseline >= 0.5 t/ha,-7.0,-4.8,-12.9,0.4,6.8,-6.4
+end_ssp126,missing years skipped; baseline >= 0.1 t/ha,-6.9,-4.7,-12.7,0.5,6.8,-6.4
+end_ssp126,missing years skipped; any baseline > 0,1498743265084784651534336.0,0.2,-8.4,5.2,85428366109832724869021696.0,-6.4

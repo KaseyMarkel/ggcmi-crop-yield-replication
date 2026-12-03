@@ -1,0 +1,13 @@
+,frac_crash_area_below_m50,frac_crash_area_positive,median_change_in_crash_cells,crash_area_still_below_m50_if_dropped
+acea,0.575,0.175,-21.457,0.984
+crover,0.693,0.018,-35.469,0.976
+cygma1p74,0.746,0.000,-97.378,0.934
+dssat-pythia,0.927,0.000,-79.411,0.943
+epic-iiasa,0.887,0.000,-50.678,0.961
+isam,0.876,0.001,-44.583,0.955
+ldndc,0.000,0.079,-0.721,1.000
+lpjml,0.283,0.000,-91.811,0.965
+pdssat,0.584,0.000,-91.480,0.953
+pepic,0.954,0.000,-67.727,0.941
+promet,0.002,0.948,67.935,0.999
+simplace-lintul5,0.306,0.000,-100.000,0.968

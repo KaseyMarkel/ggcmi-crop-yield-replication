@@ -1,0 +1,31 @@
+variant,period,n_members,n_cropmodels,n_gcms,global_mean_pct,global_median_pct,global_q25,global_q75,global_median_modelyield_pct,prodweighted_mean_of_median_map_pct,area_frac_median_below_m50,prod_frac_median_below_m50,column
+replication (12 crop models x 5 GCMs),end_ssp126,57,12,5,-6.908,-4.662,-12.736,0.463,-4.448,-4.529,0.000,0.000,"SSP1-2.6, 2069-2099"
+replication (12 crop models x 5 GCMs),end_ssp585,57,12,5,-25.416,-27.915,-38.152,-8.270,-26.421,-23.756,0.013,0.012,"SSP5-8.5, 2069-2099"
+replication (12 crop models x 5 GCMs),gwl20,57,12,5,-8.713,-8.081,-14.896,-0.838,-7.569,-7.490,0.000,0.000,+2.0 C (central ~2050)
+replication (12 crop models x 5 GCMs),gwl27,57,12,5,-13.251,-12.988,-21.445,-2.304,-12.447,-11.802,0.000,0.000,"+2.7 C (central ~2100, current policies)"
+replication (12 crop models x 5 GCMs),gwl30,57,12,5,-15.165,-15.355,-24.332,-3.105,-14.701,-13.618,0.001,0.000,+3.0 C
+drop UKESM1-0-LL & IPSL-CM6A-LR,end_ssp126,34,12,3,-2.888,-2.768,-8.297,2.131,-2.903,-2.138,0.000,0.000,"SSP1-2.6, 2069-2099"
+drop UKESM1-0-LL & IPSL-CM6A-LR,end_ssp585,34,12,3,-17.451,-17.060,-30.707,-4.442,-18.452,-16.251,0.003,0.002,"SSP5-8.5, 2069-2099"
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl20,34,12,3,-8.142,-7.408,-15.547,-0.600,-8.751,-7.224,0.000,0.000,+2.0 C (central ~2050)
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl27,34,12,3,-11.506,-10.874,-21.342,-0.243,-11.809,-10.331,0.001,0.000,"+2.7 C (central ~2100, current policies)"
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl30,34,12,3,-13.099,-12.583,-24.332,-0.448,-13.988,-11.826,0.001,0.001,+3.0 C
+FAOSTAT-weighted: interannual r,end_ssp126,57,12,5,-6.183,-3.087,-10.606,1.129,-3.829,-4.007,0.000,0.000,"SSP1-2.6, 2069-2099"
+FAOSTAT-weighted: interannual r,end_ssp585,57,12,5,-23.637,-19.607,-36.887,-6.802,-19.916,-21.762,0.010,0.009,"SSP5-8.5, 2069-2099"
+FAOSTAT-weighted: interannual r,gwl20,57,12,5,-7.940,-7.408,-13.522,-0.706,-6.981,-6.802,0.000,0.000,+2.0 C (central ~2050)
+FAOSTAT-weighted: interannual r,gwl27,57,12,5,-12.114,-10.993,-21.245,-2.304,-11.809,-10.652,0.000,0.000,"+2.7 C (central ~2100, current policies)"
+FAOSTAT-weighted: interannual r,gwl30,57,12,5,-13.870,-12.583,-23.972,-2.807,-13.988,-12.198,0.001,0.000,+3.0 C
+FAOSTAT-weighted: yield level,end_ssp126,57,12,5,-6.966,-4.662,-12.736,0.463,-4.448,-4.664,0.000,0.000,"SSP1-2.6, 2069-2099"
+FAOSTAT-weighted: yield level,end_ssp585,57,12,5,-25.684,-27.915,-38.152,-8.270,-27.252,-24.180,0.013,0.011,"SSP5-8.5, 2069-2099"
+FAOSTAT-weighted: yield level,gwl20,57,12,5,-8.849,-8.124,-15.547,-0.838,-8.221,-7.766,0.000,0.000,+2.0 C (central ~2050)
+FAOSTAT-weighted: yield level,gwl27,57,12,5,-13.419,-15.053,-21.445,-2.304,-13.459,-12.130,0.000,0.000,"+2.7 C (central ~2100, current policies)"
+FAOSTAT-weighted: yield level,gwl30,57,12,5,-15.354,-16.811,-24.332,-3.105,-14.930,-13.987,0.001,0.000,+3.0 C
++ LPJ-GUESS (13 crop models; post-paper),end_ssp126,62,13,5,-5.963,-3.087,-10.606,1.234,-3.829,-3.674,0.000,0.000,"SSP1-2.6, 2069-2099"
++ LPJ-GUESS (13 crop models; post-paper),end_ssp585,62,13,5,-22.565,-19.607,-37.192,-4.442,-19.916,-20.451,0.006,0.006,"SSP5-8.5, 2069-2099"
++ LPJ-GUESS (13 crop models; post-paper),gwl20,62,13,5,-7.717,-7.408,-14.627,0.170,-7.056,-6.331,0.000,0.000,+2.0 C (central ~2050)
++ LPJ-GUESS (13 crop models; post-paper),gwl27,62,13,5,-11.745,-10.993,-21.342,-0.342,-11.809,-10.159,0.000,0.000,"+2.7 C (central ~2100, current policies)"
++ LPJ-GUESS (13 crop models; post-paper),gwl30,62,13,5,-13.459,-12.583,-23.990,-0.946,-13.988,-11.708,0.001,0.000,+3.0 C
+drop ACEA (balanced 11 x 5),end_ssp126,55,11,5,-6.795,-3.617,-12.736,0.921,-4.051,-4.378,0.000,0.000,"SSP1-2.6, 2069-2099"
+drop ACEA (balanced 11 x 5),end_ssp585,55,11,5,-25.582,-27.915,-42.022,-6.802,-27.252,-24.037,0.014,0.012,"SSP5-8.5, 2069-2099"
+drop ACEA (balanced 11 x 5),gwl20,55,11,5,-8.764,-8.081,-15.547,-0.706,-8.221,-7.542,0.000,0.000,+2.0 C (central ~2050)
+drop ACEA (balanced 11 x 5),gwl27,55,11,5,-13.324,-12.988,-23.018,-2.022,-13.459,-11.924,0.000,0.000,"+2.7 C (central ~2100, current policies)"
+drop ACEA (balanced 11 x 5),gwl30,55,11,5,-15.237,-15.355,-26.274,-2.807,-14.930,-13.773,0.001,0.000,+3.0 C

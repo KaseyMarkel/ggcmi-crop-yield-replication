@@ -1,0 +1,31 @@
+variant,period,n_members,n_cropmodels,n_gcms,global_mean_pct,global_median_pct,global_q25,global_q75,global_median_modelyield_pct,prodweighted_mean_of_median_map_pct,area_frac_median_below_m50,prod_frac_median_below_m50,column
+replication (12 crop models x 5 GCMs),end_ssp126,57,12,5,5.599,4.543,1.535,9.608,5.564,5.327,0.000,0.000,"SSP1-2.6, 2069-2099"
+replication (12 crop models x 5 GCMs),end_ssp585,57,12,5,13.191,12.949,-3.705,29.372,9.154,6.933,0.041,0.044,"SSP5-8.5, 2069-2099"
+replication (12 crop models x 5 GCMs),gwl20,57,12,5,7.669,6.503,3.133,10.444,5.626,6.267,0.000,0.000,+2.0 C (central ~2050)
+replication (12 crop models x 5 GCMs),gwl27,57,12,5,11.558,9.012,3.397,14.009,7.715,8.348,0.003,0.003,"+2.7 C (central ~2100, current policies)"
+replication (12 crop models x 5 GCMs),gwl30,57,12,5,13.056,10.585,3.255,18.878,8.342,8.890,0.010,0.012,+3.0 C
+drop UKESM1-0-LL & IPSL-CM6A-LR,end_ssp126,34,12,3,7.742,6.547,3.249,10.093,6.486,6.986,0.000,0.000,"SSP1-2.6, 2069-2099"
+drop UKESM1-0-LL & IPSL-CM6A-LR,end_ssp585,34,12,3,21.393,13.561,8.642,36.058,12.163,13.244,0.029,0.032,"SSP5-8.5, 2069-2099"
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl20,34,12,3,10.584,8.680,4.555,13.093,7.559,8.960,0.000,0.000,+2.0 C (central ~2050)
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl27,34,12,3,16.421,11.882,5.237,28.166,10.661,12.314,0.002,0.003,"+2.7 C (central ~2100, current policies)"
+drop UKESM1-0-LL & IPSL-CM6A-LR,gwl30,34,12,3,18.785,12.974,6.950,33.775,11.248,13.348,0.004,0.005,+3.0 C
+FAOSTAT-weighted: interannual r,end_ssp126,57,12,5,6.684,7.111,2.628,9.846,6.491,6.016,0.001,0.001,"SSP1-2.6, 2069-2099"
+FAOSTAT-weighted: interannual r,end_ssp585,57,12,5,15.359,13.110,-3.705,33.000,12.432,8.928,0.043,0.046,"SSP5-8.5, 2069-2099"
+FAOSTAT-weighted: interannual r,gwl20,57,12,5,8.615,7.186,3.312,10.971,5.911,6.649,0.001,0.001,+2.0 C (central ~2050)
+FAOSTAT-weighted: interannual r,gwl27,57,12,5,12.802,9.539,3.397,16.985,9.073,9.130,0.011,0.013,"+2.7 C (central ~2100, current policies)"
+FAOSTAT-weighted: interannual r,gwl30,57,12,5,14.422,11.076,3.255,18.961,10.107,9.882,0.019,0.022,+3.0 C
+FAOSTAT-weighted: yield level,end_ssp126,57,12,5,5.349,4.543,1.299,9.608,5.219,5.341,0.000,0.000,"SSP1-2.6, 2069-2099"
+FAOSTAT-weighted: yield level,end_ssp585,57,12,5,12.006,12.738,-3.801,29.372,9.020,6.373,0.040,0.043,"SSP5-8.5, 2069-2099"
+FAOSTAT-weighted: yield level,gwl20,57,12,5,7.400,6.260,2.792,10.444,5.405,6.234,0.000,0.000,+2.0 C (central ~2050)
+FAOSTAT-weighted: yield level,gwl27,57,12,5,11.097,7.716,2.597,14.009,7.149,8.262,0.002,0.002,"+2.7 C (central ~2100, current policies)"
+FAOSTAT-weighted: yield level,gwl30,57,12,5,12.485,10.193,1.087,18.878,8.140,8.783,0.008,0.010,+3.0 C
++ LPJ-GUESS (13 crop models; post-paper),end_ssp126,62,13,5,6.493,5.773,2.540,12.868,5.736,6.269,0.000,0.000,"SSP1-2.6, 2069-2099"
++ LPJ-GUESS (13 crop models; post-paper),end_ssp585,62,13,5,15.391,13.383,-1.931,33.000,10.149,8.804,0.036,0.038,"SSP5-8.5, 2069-2099"
++ LPJ-GUESS (13 crop models; post-paper),gwl20,62,13,5,8.795,7.162,3.136,13.084,5.859,7.369,0.000,0.000,+2.0 C (central ~2050)
++ LPJ-GUESS (13 crop models; post-paper),gwl27,62,13,5,13.219,9.539,3.625,20.350,8.580,9.772,0.001,0.000,"+2.7 C (central ~2100, current policies)"
++ LPJ-GUESS (13 crop models; post-paper),gwl30,62,13,5,14.925,11.076,3.389,23.195,10.107,10.511,0.003,0.003,+3.0 C
+drop ACEA (balanced 11 x 5),end_ssp126,55,11,5,5.069,3.924,1.299,9.327,5.219,5.039,0.000,0.000,"SSP1-2.6, 2069-2099"
+drop ACEA (balanced 11 x 5),end_ssp585,55,11,5,11.443,12.738,-3.801,27.390,9.020,6.046,0.041,0.044,"SSP5-8.5, 2069-2099"
+drop ACEA (balanced 11 x 5),gwl20,55,11,5,7.069,6.260,2.792,9.905,5.405,5.911,0.000,0.000,+2.0 C (central ~2050)
+drop ACEA (balanced 11 x 5),gwl27,55,11,5,10.680,7.716,3.233,14.005,7.149,7.935,0.004,0.005,"+2.7 C (central ~2100, current policies)"
+drop ACEA (balanced 11 x 5),gwl30,55,11,5,12.045,10.193,1.999,16.150,8.140,8.446,0.011,0.013,+3.0 C

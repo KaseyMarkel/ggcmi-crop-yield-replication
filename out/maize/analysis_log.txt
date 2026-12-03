@@ -1,0 +1,79 @@
+src/07_analysis.py:138: RuntimeWarning: All-NaN slice encountered
+  med_map = np.nanmedian(rc, axis=0)
+src/07_analysis.py:144: RuntimeWarning: invalid value encountered in divide
+  agree = (np.sign(rc) == np.sign(med_map)[None]).sum(0) / np.isfinite(rc).sum(0)
+src/07_analysis.py:138: RuntimeWarning: All-NaN slice encountered
+  med_map = np.nanmedian(rc, axis=0)
+src/07_analysis.py:144: RuntimeWarning: invalid value encountered in divide
+  agree = (np.sign(rc) == np.sign(med_map)[None]).sum(0) / np.isfinite(rc).sum(0)
+src/07_analysis.py:312: RuntimeWarning: All-NaN slice encountered
+  cm_med[m] = np.nanmedian(rc585[idx][:, crash], axis=0)
+src/07_analysis.py:326: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(rc585[keep][:, crash], axis=0)
+src/07_analysis.py:334: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(rc585[keep][:, crash], axis=0)
+src/07_analysis.py:345: RuntimeWarning: invalid value encountered in divide
+  nb = np.where(crash, (rc585 < -50).sum(0) / np.isfinite(rc585).sum(0), np.nan)
+column                                   SSP1-2.6, 2069-2099 SSP5-8.5, 2069-2099 +2.0 C (central ~2050) +2.7 C (central ~2100, current policies)             +3.0 C
+variant                                                                                                                                                            
+replication (12 crop models x 5 GCMs)       -6.9 (-13 to +0)   -25.4 (-38 to -8)       -8.7 (-15 to -1)                        -13.3 (-21 to -2)  -15.2 (-24 to -3)
+drop UKESM1-0-LL & IPSL-CM6A-LR              -2.9 (-8 to +2)   -17.5 (-31 to -4)       -8.1 (-16 to -1)                        -11.5 (-21 to -0)  -13.1 (-24 to -0)
+FAOSTAT-weighted: interannual r             -6.2 (-11 to +1)   -23.6 (-37 to -7)       -7.9 (-14 to -1)                        -12.1 (-21 to -2)  -13.9 (-24 to -3)
+FAOSTAT-weighted: yield level               -7.0 (-13 to +0)   -25.7 (-38 to -8)       -8.8 (-16 to -1)                        -13.4 (-21 to -2)  -15.4 (-24 to -3)
++ LPJ-GUESS (13 crop models; post-paper)    -6.0 (-11 to +1)   -22.6 (-37 to -4)       -7.7 (-15 to +0)                        -11.7 (-21 to -0)  -13.5 (-24 to -1)
+drop ACEA (balanced 11 x 5)                 -6.8 (-13 to +1)   -25.6 (-42 to -7)       -8.8 (-16 to -1)                        -13.3 (-23 to -2)  -15.2 (-26 to -3)
+
+crash cells by crop model:
+                   frac_crash_area_below_m50  frac_crash_area_positive  median_change_in_crash_cells  crash_area_still_below_m50_if_dropped
+acea                                  0.344                     0.005                       -56.460                                  0.904
+crover                                0.090                     0.006                       -40.372                                  0.993
+cygma1p74                             0.784                     0.000                       -99.986                                  0.589
+dssat-pythia                          0.934                     0.000                       -91.357                                  0.496
+epic-iiasa                            0.552                     0.001                       -56.507                                  0.950
+isam                                  0.924                     0.000                       -68.286                                  0.638
+ldndc                                 0.000                     0.907                         0.524                                  1.000
+lpjml                                 0.050                     0.091                       -19.350                                  1.000
+pdssat                                0.876                     0.000                       -98.272                                  0.498
+pepic                                 0.613                     0.000                       -66.204                                  0.874
+promet                                0.004                     0.647                        28.081                                  1.000
+simplace-lintul5                      0.941                     0.000                      -100.000                                  0.512
+
+aggregate over crash cells:
+ gcm               gfdl-esm4  ipsl-cm6a-lr  mpi-esm1-2-hr  mri-esm2-0  ukesm1-0-ll
+model                                                                            
+acea                    NaN           NaN            NaN       -23.0        -46.0
+crover                -32.0         -52.0          -30.0       -39.0        -54.0
+cygma1p74             -97.0        -100.0          -97.0       -98.0       -100.0
+dssat-pythia          -83.0         -96.0          -80.0       -89.0        -98.0
+epic-iiasa            -43.0         -64.0          -38.0       -52.0        -69.0
+isam                  -66.0         -76.0          -57.0       -71.0        -82.0
+ldndc                  12.0           8.0           15.0         5.0          6.0
+lpjml                 -16.0         -34.0          -13.0       -21.0        -36.0
+pdssat                -84.0         -97.0          -79.0       -90.0        -99.0
+pepic                 -44.0         -66.0          -39.0       -53.0        -71.0
+promet                 12.0          -3.0           17.0        10.0         -6.0
+simplace-lintul5      -87.0         -98.0          -80.0       -93.0       -100.0
+
+drop-k:
+                                                dropped crash_area_still_below_m50 median_of_cellmedians
+0                                                                             1.0            -60.456074
+1                                            cygma1p74                   0.588894            -55.651924
+2                           cygma1p74,simplace-lintul5                    0.23126            -49.618595
+3                    cygma1p74,simplace-lintul5,pdssat                   0.154709            -43.402985
+4       cygma1p74,simplace-lintul5,pdssat,dssat-pythia                   0.104235            -37.135292
+5  cygma1p74,simplace-lintul5,pdssat,dssat-pythia,isam                   0.067103            -30.728924
+
+aggregation-rule sensitivity:
+     period                                                       rule          mean  median   q25  q75          max  paper
+end_ssp585 main: missing year in valid cell = 0; baseline >= 0.1 t/ha -2.540000e+01   -27.9 -38.2 -8.3 1.550000e+01  -24.1
+end_ssp585                              missing = 0; any baseline > 0  2.856072e+11    -8.8 -28.0  5.9 1.623293e+13  -24.1
+end_ssp585                         missing = 0; baseline >= 0.01 t/ha -2.400000e+01   -19.7 -37.8 -8.1 1.710000e+01  -24.1
+end_ssp585                          missing = 0; baseline >= 0.5 t/ha -2.590000e+01   -27.9 -38.6 -8.5 1.440000e+01  -24.1
+end_ssp585                missing years skipped; baseline >= 0.1 t/ha -2.540000e+01   -27.9 -38.2 -8.3 1.550000e+01  -24.1
+end_ssp585                    missing years skipped; any baseline > 0  2.856072e+11    -8.8 -28.0  5.9 1.623293e+13  -24.1
+end_ssp126 main: missing year in valid cell = 0; baseline >= 0.1 t/ha -6.900000e+00    -4.7 -12.7  0.5 6.800000e+00   -6.4
+end_ssp126                              missing = 0; any baseline > 0  1.498743e+24     0.5  -7.1  5.2 8.542837e+25   -6.4
+end_ssp126                         missing = 0; baseline >= 0.01 t/ha -6.600000e+00    -4.5 -12.6  0.5 6.800000e+00   -6.4
+end_ssp126                          missing = 0; baseline >= 0.5 t/ha -7.000000e+00    -4.8 -12.9  0.4 6.800000e+00   -6.4
+end_ssp126                missing years skipped; baseline >= 0.1 t/ha -6.900000e+00    -4.7 -12.7  0.5 6.800000e+00   -6.4
+end_ssp126                    missing years skipped; any baseline > 0  1.498743e+24     0.2  -8.4  5.2 8.542837e+25   -6.4
